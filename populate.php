@@ -5,7 +5,7 @@
  * Inserts sample data into all 10 tables
  * Maintains referential integrity by inserting in correct order
  */
-
+ 
 require_once 'config.php';
 
 function insertData($conn, $data, $tableName) {
